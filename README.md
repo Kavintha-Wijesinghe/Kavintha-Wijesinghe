@@ -2,7 +2,7 @@
 
 <h1 align="center">I'm Kavintha 😃</h1>  
 
-<h2 align="center">I'm an Artificial Intelligence Engineer</h2>   
+<h2 align="center">I'm an Electronic and Electrical Engineer | AI Enthusiast</h2>   
 
 ---
 
