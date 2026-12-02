@@ -1,72 +1,40 @@
-<h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you.</h1>
+# Kavintha Wijesinghe
 
-<h1 align="center">I'm Kavintha 😃</h1>  
+**AI & Machine Learning Engineer | Python Automation | Computer Vision**
 
-<h2 align="center">I'm an Electronic and Electrical Engineer | AI Enthusiast</h2>   
+I develop AI-powered software, data workflows and engineering prototypes that turn complex technical requirements into practical applications. My background combines electronic and electrical engineering with machine learning and software development.
 
----
+## What I can help build
 
-### 👨‍💻 Technical Experience & Interests  
-- Deep Learning  
-- Machine Learning  
-- Computer Vision  
-- Natural Language Processing (NLP)  
-- MLOps  
-- Generative AI  
+- **Conversational AI:** voice agents, LLM integrations, structured function calling and custom business workflows.
+- **Python automation:** web research, data extraction, API integrations and data processing.
+- **Computer vision:** object detection, OCR and video analytics.
+- **Data engineering:** ingestion, transformation, database workflows and containerized environments.
+- **Embedded engineering:** signal acquisition, processing and hardware–software integration.
 
----
+## Selected projects
 
-### ⚡ Technologies I Use  
+| Project | What it demonstrates | Technologies |
+| --- | --- | --- |
+| [AI Phone Agent](https://github.com/Kavintha-Wijesinghe/Python-Realtime-Voice-Agent-Deepgram-Twilio-with-Function-Calling) | Voice streaming and sample order automation | Python, Twilio, Deepgram |
+| [AI Web Research Agent](https://github.com/Kavintha-Wijesinghe/AI-Powered-Web-Scraping-Agent) | Natural-language research and travel planning | Python, Streamlit, Selenium |
+| [License Plate Recognition](https://github.com/Kavintha-Wijesinghe/End-to-End-License-Plate-Detection-Recognition-YOLO-EasyOCR-) | Detection and text extraction from video or images | YOLO, OpenCV, EasyOCR |
+| [Weather Data Pipeline](https://github.com/Kavintha-Wijesinghe/End-to-End-Weather-Data-Pipeline) | Containerized data ingestion and transformation | Docker, PostgreSQL, dbt, Airflow |
+| [Basketball Video Analytics](https://github.com/Kavintha-Wijesinghe/Real-time-Basketball-Violation-Detection) | Experimental movement and violation detection | YOLO, pose estimation |
+| [EEG Brain–Computer Interface](https://github.com/Kavintha-Wijesinghe/BCI-EEG-Signal-Acquisition-Device-for-Disabled-Communication) | Assistive communication research prototype | ESP32, signal processing, Python |
 
-#### Languages and Tools:
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LLaMA](https://img.shields.io/badge/LLaMA-FFCA28?style=for-the-badge&logo=meta&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=chainlink&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logo=yolo&logoColor=black)
-![RCNN](https://img.shields.io/badge/RCNN-FF0000?style=for-the-badge&logo=keras&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![LSTM](https://img.shields.io/badge/LSTM-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Darknet](https://img.shields.io/badge/Darknet-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Kubeflow](https://img.shields.io/badge/Kubeflow-326CE5?style=for-the-badge&logo=kubeflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-007ACC?style=for-the-badge&logo=pinecone&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+These repositories include personal and research prototypes. Each project documents its own scope and limitations; production deployments and measured performance are not implied.
 
----
+## Engineering toolkit
 
-### 📊 GitHub Stats  
+| Area | Tools |
+| --- | --- |
+| AI and machine learning | PyTorch, TensorFlow, scikit-learn, LangChain |
+| Backend and integration | Python, FastAPI, Flask, REST APIs, WebSockets |
+| Computer vision | OpenCV, YOLO, OCR |
+| Data and deployment | SQL, Docker, Git, Linux |
+| Embedded and signal processing | C++, MATLAB, ESP32 |
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kavintha-Wijesinghe&layout=compact&theme=dark&hide_border=true)  
+## Engineering approach
 
-![Kavintha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kavintha-Wijesinghe&show_icons=true&theme=dark&hide_border=true)  
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Kavintha-Wijesinghe&theme=dark&hide_border=true)  
-
----
-
-### 📫 Connect with Me  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-link)  
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/yourusername)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://yourwebsite.com)  
+I focus on understanding requirements, choosing appropriate tools, documenting implementation decisions and validating results against the intended use case. For client projects, scope, testing and deployment requirements should be agreed before implementation.
