@@ -1,40 +1,60 @@
 # Kavintha Wijesinghe
 
-**AI & Machine Learning Engineer | Python Automation | Computer Vision**
+**AI & Machine Learning Engineer** · Python Automation · Computer Vision
 
-I develop AI-powered software, data workflows and engineering prototypes that turn complex technical requirements into practical applications. My background combines electronic and electrical engineering with machine learning and software development.
+I build AI-powered applications that automate customer interactions, extract information from data and connect intelligent features to business software.
 
-## What I can help build
+My background in electronic and electrical engineering complements hands-on experience developing AI applications, backend APIs and hardware–software systems.
 
-- **Conversational AI:** voice agents, LLM integrations, structured function calling and custom business workflows.
-- **Python automation:** web research, data extraction, API integrations and data processing.
-- **Computer vision:** object detection, OCR and video analytics.
-- **Data engineering:** ingestion, transformation, database workflows and containerized environments.
-- **Embedded engineering:** signal acquisition, processing and hardware–software integration.
+[Explore selected work](#selected-work) · [Technical expertise](#technical-expertise) · [Experience](#experience)
 
-## Selected projects
+## What I can build
 
-| Project | What it demonstrates | Technologies |
-| --- | --- | --- |
-| [AI Phone Agent](https://github.com/Kavintha-Wijesinghe/Python-Realtime-Voice-Agent-Deepgram-Twilio-with-Function-Calling) | Voice streaming and sample order automation | Python, Twilio, Deepgram |
-| [AI Web Research Agent](https://github.com/Kavintha-Wijesinghe/AI-Powered-Web-Scraping-Agent) | Natural-language research and travel planning | Python, Streamlit, Selenium |
-| [License Plate Recognition](https://github.com/Kavintha-Wijesinghe/End-to-End-License-Plate-Detection-Recognition-YOLO-EasyOCR-) | Detection and text extraction from video or images | YOLO, OpenCV, EasyOCR |
-| [Weather Data Pipeline](https://github.com/Kavintha-Wijesinghe/End-to-End-Weather-Data-Pipeline) | Containerized data ingestion and transformation | Docker, PostgreSQL, dbt, Airflow |
-| [Basketball Video Analytics](https://github.com/Kavintha-Wijesinghe/Real-time-Basketball-Violation-Detection) | Experimental movement and violation detection | YOLO, pose estimation |
-| [EEG Brain–Computer Interface](https://github.com/Kavintha-Wijesinghe/BCI-EEG-Signal-Acquisition-Device-for-Disabled-Communication) | Assistive communication research prototype | ESP32, signal processing, Python |
+| AI agents & automation | Computer vision & data |
+| :--- | :--- |
+| Voice assistants and conversational AI | Object detection and OCR |
+| LLM and retrieval-augmented applications | Image and video analytics |
+| Python scripts and API integrations | Data extraction and ELT pipelines |
 
-These repositories include personal and research prototypes. Each project documents its own scope and limitations; production deployments and measured performance are not implied.
+## Selected work
 
-## Engineering toolkit
+Click a project to explore its source code, architecture and available demonstrations.
 
-| Area | Tools |
-| --- | --- |
-| AI and machine learning | PyTorch, TensorFlow, scikit-learn, LangChain |
-| Backend and integration | Python, FastAPI, Flask, REST APIs, WebSockets |
-| Computer vision | OpenCV, YOLO, OCR |
-| Data and deployment | SQL, Docker, Git, Linux |
-| Embedded and signal processing | C++, MATLAB, ESP32 |
+<table>
+<tr><td width="50%"><a href="https://github.com/Kavintha-Wijesinghe/Python-Realtime-Voice-Agent-Deepgram-Twilio-with-Function-Calling"><img width="100%" src="https://raw.githubusercontent.com/Kavintha-Wijesinghe/Kavintha-Wijesinghe/main/assets/voice.svg" alt="AI Phone Agent — view project"></a></td><td width="50%"><a href="https://github.com/Kavintha-Wijesinghe/AI-Powered-Web-Scraping-Agent"><img width="100%" src="https://raw.githubusercontent.com/Kavintha-Wijesinghe/Kavintha-Wijesinghe/main/assets/research.svg" alt="AI Web Research Agent — view project"></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/Kavintha-Wijesinghe/End-to-End-License-Plate-Detection-Recognition-YOLO-EasyOCR-"><img width="100%" src="https://raw.githubusercontent.com/Kavintha-Wijesinghe/Kavintha-Wijesinghe/main/assets/vision.svg" alt="License Plate Recognition — view project"></a></td><td width="50%"><a href="https://github.com/Kavintha-Wijesinghe/End-to-End-Weather-Data-Pipeline"><img width="100%" src="https://raw.githubusercontent.com/Kavintha-Wijesinghe/Kavintha-Wijesinghe/main/assets/data.svg" alt="Weather Data Pipeline — view project"></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/Kavintha-Wijesinghe/Real-time-Basketball-Violation-Detection"><img width="100%" src="https://raw.githubusercontent.com/Kavintha-Wijesinghe/Kavintha-Wijesinghe/main/assets/sport.svg" alt="Basketball Video Analytics — view project"></a></td><td width="50%"><a href="https://github.com/Kavintha-Wijesinghe/BCI-EEG-Signal-Acquisition-Device-for-Disabled-Communication"><img width="100%" src="https://raw.githubusercontent.com/Kavintha-Wijesinghe/Kavintha-Wijesinghe/main/assets/eeg.svg" alt="EEG Brain–Computer Interface — view project"></a></td></tr>
+</table>
 
-## Engineering approach
+**Project evidence:** The [license plate recognition repository](https://github.com/Kavintha-Wijesinghe/End-to-End-License-Plate-Detection-Recognition-YOLO-EasyOCR-) includes example outputs and a demonstration GIF. The [weather pipeline](https://github.com/Kavintha-Wijesinghe/End-to-End-Weather-Data-Pipeline) includes a documented architecture. The voice agent includes an implementation and an illustrative workflow; live call validation is not yet documented.
 
-I focus on understanding requirements, choosing appropriate tools, documenting implementation decisions and validating results against the intended use case. For client projects, scope, testing and deployment requirements should be agreed before implementation.
+These are selected personal and research projects, not claims of completed client contracts.
+
+## Experience
+
+- **Machine learning engineering:** AI applications, REST APIs, document processing, RAG systems, data preparation and model evaluation.
+- **Software engineering:** React and React Native components, API integration, .NET and Power BI reporting.
+- **Electrical engineering:** Control panel and MCC design, electrical systems and hardware integration.
+
+## Technical expertise
+
+| Area | Selected tools |
+| :--- | :--- |
+| AI & ML | PyTorch, TensorFlow, scikit-learn, LangChain, LangGraph |
+| Backend | Python, FastAPI, Flask, WebSockets, REST APIs |
+| Vision & OCR | YOLO, OpenCV, EasyOCR |
+| Data & deployment | SQL, Docker, Git, Linux, vector databases |
+| Engineering | C++, MATLAB, ESP32, Altium Designer |
+
+## Education & professional development
+
+- BSc (Hons), Electronic & Electrical Engineering — South Eastern University of Sri Lanka
+- Bachelor of Information Technology studies — University of Colombo
+- Machine Learning and Deep Learning specializations — DeepLearning.AI
+- IBM AI Engineering and Data Science professional certificates
+
+## How I approach projects
+
+**Understand the problem → Define the scope → Build the solution → Validate and document.**
+
+I focus on practical, maintainable implementations, clear communication and testing appropriate to the intended use case. Each repository documents its own scope; production readiness and performance require separate validation.
