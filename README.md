@@ -1,4 +1,4 @@
-## Kavintha Wijesinghe
+# Kavintha Wijesinghe
 
 **AI & Machine Learning Engineer** · Python Automation · Computer Vision
 
